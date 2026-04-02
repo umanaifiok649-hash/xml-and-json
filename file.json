@@ -1,0 +1,75 @@
+{
+  "shopName": "My Shop",
+  "products": [
+    {
+      "id": 1,
+      "name": "Bottle Water",
+      "category": "Beverage",
+      "price": 300,
+      "quantity": 50
+    },
+    {
+      "id": 2,
+      "name": "Soft Drink",
+      "category": "Beverage",
+      "price": 500,
+      "quantity": 40
+    },
+    {
+      "id": 3,
+      "name": "Bread",
+      "category": "Food",
+      "price": 700,
+      "quantity": 30
+    },
+    {
+      "id": 4,
+      "name": "Milk",
+      "category": "Dairy",
+      "price": 1200,
+      "quantity": 20
+    },
+    {
+      "id": 5,
+      "name": "Rice (1kg)",
+      "category": "Grains",
+      "price": 1500,
+      "quantity": 25
+    },
+    {
+      "id": 6,
+      "name": "Cooking Oil",
+      "category": "Grocery",
+      "price": 2500,
+      "quantity": 15
+    },
+    {
+      "id": 7,
+      "name": "Soap",
+      "category": "Toiletries",
+      "price": 400,
+      "quantity": 60
+    },
+    {
+      "id": 8,
+      "name": "Toothpaste",
+      "category": "Toiletries",
+      "price": 800,
+      "quantity": 35
+    },
+    {
+      "id": 9,
+      "name": "Biscuits",
+      "category": "Snacks",
+      "price": 300,
+      "quantity": 45
+    },
+    {
+      "id": 10,
+      "name": "Sugar (1kg)",
+      "category": "Grocery",
+      "price": 1000,
+      "quantity": 20
+    }
+  ]
+}

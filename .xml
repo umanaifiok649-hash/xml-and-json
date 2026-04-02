@@ -1,0 +1,138 @@
+<xml version="1.0"  encode="utf-8"?>
+<!--shop database--> 
+<items xmlns :" https://www.google.com">
+<category id="beverages">
+<price> #3800.00</price>
+<name>Bournvita 3kg tin</Name>
+<quantity>10</quantity>
+</category> 
+<amount>38000.00<amount> 
+<batchno> 2345467</bactno>        
+<items>
+
+
+
+<item2>                
+<category id="beverages">
+<name>Milo 1kg</name>
+<price>2500.00</price>
+<quantity>15<quantity>
+<amount>37500.00</amount>
+<batchno>253331</batchno>
+<categories>
+</item>
+
+
+
+
+<item>
+<category id="beverage">
+<name>milo 1kg</name>
+<quantity>15</quantity>
+<amount>37500</amount>
+<batchno>1323123<batchno>
+</category>
+</item>
+
+
+
+
+<item>
+<category id="beverage">
+<name>cay <name>
+<quantity>1 jug<quantity>
+<amount>1600<amount>
+<batchno>151510<batchno>
+</category>
+</item>
+
+
+
+
+
+<item>
+<category id="beverage">
+<name>cappuccino<name>
+<quantity>6kg<quantity>
+<amount>3500.00<amount>
+<batchno>43212<batchno>
+</category>
+</item>
+
+
+
+
+
+
+
+
+<item>
+<category id="beverage">
+<name>green tea<name>
+<quantity>3 packs<quantity>
+<amount>8000.00<amount>
+<batchno>43213<batchno>
+</category>
+</item>
+
+
+
+
+
+
+
+
+
+<item>
+<category id="beverage">
+<name>ovaltine<name>
+<quantity>400g<quantity>
+<amount>5000.00<amount>
+<batchno>43216<batchno>
+</category>
+</item>
+
+
+
+
+
+
+<item>
+<categories id="beverages">
+<name>Matcha<name>
+<amount>9000.00<amount>
+<batchno>43218<batchno>
+</category>
+<item>
+
+
+
+
+
+
+
+<item>
+<category id="beverage">
+<name>latte<name>
+<amount>9000<amount>
+<batchno>66689<batchno>
+</category>
+</item>
+
+
+
+
+
+
+<item>
+<category id="beverage">
+<name>espresso<name>
+<amount>7000.00<amount>
+<batchno>999780<batchno>
+<category>
+
+
+
+    
+</body>
+</html>

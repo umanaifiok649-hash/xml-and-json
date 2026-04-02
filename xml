@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<class name="Class 3">
+    
+    <student>
+        <id>1</id>
+        <name>John Okafor</name>
+        <age>8</age>
+        <gender>Male</gender>
+    </student>
+
+    <student>
+        <id>2</id>
+        <name>Mary Ade</name>
+        <age>9</age>
+        <gender>Female</gender>
+    </student>
+
+    <student>
+        <id>3</id>
+        <name>Samuel Bello</name>
+        <age>8</age>
+        <gender>Male</gender>
+    </student>
+
+    <student>
+        <id>4</id>
+        <name>Grace Musa</name>
+        <age>9</age>
+        <gender>Female</gender>
+    </student>
+
+    <student>
+        <id>5</id>
+        <name>David chukwu</name>
+        <age>8</age>
+        <gender>Male</gender>
+    </student>
+
+    <student>
+        <id>6</id>
+        <name>Esther ifiok</name>
+        <age>9</age>
+        <gender>Female</gender>
+    </student>
+
+    <student>
+        <id>7</id>
+        <name>Michael Danjuma</name>
+        <age>8</age>
+        <gender>Male</gender>
+    </student>
+
+    <student>
+        <id>8</id>
+        <name>Peace owe</name>
+        <age>9</age>
+        <gender>Female</gender>
+    </student>
+
+    <student>
+        <id>9</id>
+        <name>Daniel Ibrahim</name>
+        <age>8</age>
+        <gender>Male</gender>
+    </student>
+
+    <student>
+        <id>10</id>
+        <name>elsie yakubu</name>
+        <age>9</age>
+        <gender>Female</gender>
+    </student>
+
+</class>
+
+
+
+ 
